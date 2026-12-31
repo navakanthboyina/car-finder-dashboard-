@@ -11,12 +11,12 @@
     ],
     "zipCode": "75038"
   },
-  "lastRunIso": "2026-12-31T06:33:23.507Z",
-  "lastRunLocal": "Dec 31, 2026, 12:33 AM",
+  "lastRunIso": "2026-12-31T16:28:04.099Z",
+  "lastRunLocal": "Dec 31, 2026, 10:28 AM",
   "results": [
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:21.948Z",
+      "checkedAt": "2026-12-31T16:28:01.701Z",
       "dealer": "Norm Reeves Mazda of Irving",
       "finalUrl": "https://www.carfax.com/vehicle/5J8YD9H44PL006820",
       "hasMileage": false,
@@ -32,7 +32,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:22.848Z",
+      "checkedAt": "2026-12-31T16:28:02.584Z",
       "dealer": "Honda Cars of Rockwall",
       "finalUrl": "https://www.carfax.com/vehicle/5FNYG2H70RB007119",
       "hasMileage": false,
@@ -48,7 +48,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:22.973Z",
+      "checkedAt": "2026-12-31T16:28:02.828Z",
       "dealer": "Graff Chevrolet Co",
       "finalUrl": "https://www.carfax.com/vehicle/5FNYG1H79SB072003",
       "hasMileage": false,
@@ -58,13 +58,15 @@
       "listingUrl": "https://www.carfax.com/vehicle/5FNYG1H79SB072003",
       "name": "2025 Honda Pilot Touring AWD",
       "status": "needs-review",
-      "statusCode": 403,
-      "unavailableSignals": [],
+      "statusCode": 404,
+      "unavailableSignals": [
+        "page not found"
+      ],
       "vin": "5FNYG1H79SB072003"
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.026Z",
+      "checkedAt": "2026-12-31T16:28:03.205Z",
       "dealer": "Grubbs Acura",
       "finalUrl": "https://www.carfax.com/vehicle/5J8TC2H50RL034131",
       "hasMileage": false,
@@ -80,7 +82,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.146Z",
+      "checkedAt": "2026-12-31T16:28:03.303Z",
       "dealer": "Hiley Acura of Fort Worth",
       "finalUrl": "https://www.carfax.com/vehicle/5J8TC2H34RL027410",
       "hasMileage": false,
@@ -96,7 +98,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.187Z",
+      "checkedAt": "2026-12-31T16:28:03.357Z",
       "dealer": "Hiley Acura of Fort Worth",
       "finalUrl": "https://www.carfax.com/vehicle/5J8TC1H50PL007454",
       "hasMileage": false,
@@ -112,7 +114,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.228Z",
+      "checkedAt": "2026-12-31T16:28:03.459Z",
       "dealer": "Vanguard Kia of Arlington",
       "finalUrl": "https://www.carfax.com/vehicle/5XYP5DGC5RG500766",
       "hasMileage": false,
@@ -128,7 +130,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.264Z",
+      "checkedAt": "2026-12-31T16:28:03.561Z",
       "dealer": "Moritz Kia Alliance",
       "finalUrl": "https://www.carfax.com/vehicle/5XYP5DGC2PG352783",
       "hasMileage": false,
@@ -144,7 +146,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.308Z",
+      "checkedAt": "2026-12-31T16:28:03.653Z",
       "dealer": "Mesquite Kia",
       "finalUrl": "https://www.carfax.com/vehicle/5XYP54HC3NG264496",
       "hasMileage": false,
@@ -160,7 +162,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.349Z",
+      "checkedAt": "2026-12-31T16:28:03.764Z",
       "dealer": "Hiley Acura of Fort Worth",
       "finalUrl": "https://www.carfax.com/vehicle/5J8TC2H59SL008522",
       "hasMileage": false,
@@ -176,7 +178,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.387Z",
+      "checkedAt": "2026-12-31T16:28:03.839Z",
       "dealer": "Norm Reeves Mazda of Irving",
       "finalUrl": "https://www.carfax.com/vehicle/7MMVABEM8SN378924",
       "hasMileage": false,
@@ -192,7 +194,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.428Z",
+      "checkedAt": "2026-12-31T16:28:03.953Z",
       "dealer": "Toyota of Rockwall",
       "finalUrl": "https://www.carfax.com/vehicle/7MMVABDY1RN221573",
       "hasMileage": false,
@@ -208,7 +210,7 @@
     },
     {
       "cameraSignals": [],
-      "checkedAt": "2026-12-31T06:33:23.467Z",
+      "checkedAt": "2026-12-31T16:28:04.048Z",
       "dealer": "Clay Cooley Nissan Richardson",
       "finalUrl": "https://www.carfax.com/vehicle/7MMVABEM6RN237764",
       "hasMileage": false,
