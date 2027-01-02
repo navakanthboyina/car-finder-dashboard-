@@ -1,5 +1,5 @@
 const verifiedTarget = 20;
-const verifiedOn = "January 1, 2027";
+const verifiedOn = "January 2, 2027";
 const minimumResale = 81;
 const requiredDealLabel = "Great Value";
 const unavailableVins = new Set([
